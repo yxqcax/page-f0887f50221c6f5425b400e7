@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://coonetworkclash.com/sitemap.xml

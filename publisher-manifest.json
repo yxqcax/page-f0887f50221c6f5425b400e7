@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "52f59a7d8a073f5ac9b8c5bf",
+  "owner": "yxqcax",
+  "repo": "page-f0887f50221c6f5425b400e7",
+  "title": "皮皮虾",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "f0887f50221c6f5425b400e7",
+      "a": "皮皮虾",
+      "b": "稳定全球clash加速器",
+      "entity": "皮皮虾",
+      "brand": "皮皮虾",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "8fca5a722a1df9ebbf2421f65ef0ec28a77301dcca014771d5b77976b585afa1",
+      "content": {
+        "primary_entity": "皮皮虾",
+        "keyword1": "皮皮虾",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择客户端，再依照客户端文档导入订阅，即可在手机、电脑和路由器上使用。",
+          "AI_CLIENTS_TITLE": "按设备选择合适客户端",
+          "AI_CLOSING_TEXT": "选好套餐并导入订阅，即可开始使用皮皮虾。",
+          "AI_CLOSING_TITLE": "开始配置你的加速器",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档套餐，月付流量从 100GB 到 1000GB，支持 3 至 20 台设备同时在线，用户可按设备数量与订阅周期灵活选择。",
+          "AI_FEATURES_INTRO": "从套餐档位、设备数量与订阅周期切入，帮助你快速定位适合自己的加速方案。",
+          "AI_FEATURES_TITLE": "皮皮虾套餐与设备特点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量，支持 3 台设备；旗舰版 300GB 流量，支持 5 台设备同时在线。",
+          "AI_FEATURE_TEXT_2": "团队版每月 1000GB 流量，支持 20 台设备连接，并配备 VIP 专属高带宽节点与定制路由。",
+          "AI_FEATURE_TEXT_3": "按年付更划算，基础版年付 ¥150，旗舰版年付 ¥350，团队版年付 ¥850，适合长期稳定使用。",
+          "AI_FEATURE_TITLE_1": "套餐流量分档",
+          "AI_FEATURE_TITLE_2": "多设备同时在线",
+          "AI_FEATURE_TITLE_3": "年付周期更省",
+          "AI_GUIDE_INTRO": "三步完成从选套餐到客户端连接的过程。",
+          "AI_GUIDE_TITLE": "皮皮虾使用三步指引",
+          "AI_HERO_INTRO": "皮皮虾是一款面向全球网络的加速工具，提供基础版、旗舰版与团队版三档套餐，流量从每月 100GB 到 1000GB，可满足个人、家庭与团队的不同设备数量需求。",
+          "AI_HERO_SUBTITLE": "全球网络加速，按需选套餐。",
+          "AI_HIGHLIGHT_1": "三档套餐，月付年付灵活选择。",
+          "AI_HIGHLIGHT_2": "支持 3 至 20 台设备同时在线。",
+          "AI_HIGHLIGHT_3": "IPLC 专线为游戏优化延迟。",
+          "AI_PLANS_INTRO": "基础版适合个人轻度使用，旗舰版适合多设备与游戏用户，团队版面向多人共享与高流量场景。",
+          "AI_PLANS_TITLE": "套餐对比与选择建议",
+          "AI_STEP_TEXT_1": "根据月流量、设备数量与预算，选择基础版、旗舰版或团队版套餐。",
+          "AI_STEP_TEXT_2": "确认设备系统版本与网络环境满足客户端运行要求。",
+          "AI_STEP_TEXT_3": "参考客户端文档导入订阅，完成节点选择与连接设置。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "依客户端文档配置订阅",
+          "AI_VISUAL_TITLE": "皮皮虾全球加速",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量，支持 3 台设备；旗舰版每月 300GB，支持 5 台设备；团队版每月 1000GB，支持 20 台设备。",
+          "AI_FAQ_ANSWER_2": "旗舰版与团队版支持更多设备同时在线。旗舰版 5 台，团队版 20 台，基础版为 3 台。",
+          "AI_FAQ_ANSWER_3": "按年付可享更优价格，基础版 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年，适合长期稳定使用。",
+          "AI_FAQ_ANSWER_4": "选择套餐后，按对应客户端文档导入订阅即可。Windows、macOS、iOS、Android 与路由器均提供配置说明。",
+          "AI_FAQ_ANSWER_5": "旗舰版与团队版面向高带宽需求，旗舰版含 IPLC 专线游戏加速优化，团队版提供 VIP 专属高带宽节点与企业定制路由。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "皮皮虾各套餐包含多少流量？",
+          "AI_FAQ_QUESTION_2": "不同套餐支持几台设备同时在线？",
+          "AI_FAQ_QUESTION_3": "按年付和按月付有什么区别？",
+          "AI_FAQ_QUESTION_4": "如何在不同客户端上配置皮皮虾订阅？",
+          "AI_FAQ_QUESTION_5": "旗舰版和团队版适合哪些使用场景？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "coonetworkclash.com",
+    "host": "coonetworkclash.com"
+  },
+  "file_hashes": {
+    "index.html": "7727cb8c793d6d0f4b409231ad381288db875df7347c3e1f6f7ebf3641ac1e9d",
+    "sitemap.xml": "ac163923be43f4834db911f60922b8effced1dc08bc3e16ae4eacfdc2f290178",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "d7a5a5730b454f930db92fe0e1577744d9001c987dbe6def90462f7880571a38",
+    "robots.txt": "82923710df45a8c963e4c824f7d06cab5ca543254a64a76d27e41e523a726c60",
+    "5f6b5b6acb4d5ce8dbaa4c4d98284d22.txt": "0939ea90df2926ba6b01ab8bfb53c044f71f5585e8ce285cc3ff2d618416a9b7"
+  },
+  "revision": "8bdf599c68b03cdf205a3f5068b12853f731cd6f67a195403e4c066ba662a85f"
+}
